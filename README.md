@@ -143,4 +143,3 @@ PhpTravels/
 
 - Tests run in a defined order (login → invalid scenarios → logout → flights).
 - The invalid-password test uses a teardown fixture to perform a successful login and reset the failed-attempts counter.
-- Use an interactive terminal when running with `STEP_MODE=1`; `input()` does not work in non-interactive environments.
