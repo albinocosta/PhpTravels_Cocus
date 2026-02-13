@@ -84,20 +84,6 @@ pytest tests/test_logout.py -v
 pytest tests/test_flights.py -v
 ```
 
-### Run with step-by-step pauses (interactive)
-
-To pause at each action and continue with Enter:
-
-```bash
-set STEP_MODE=1
-pytest tests/test_flights.py -v -s
-```
-
-**Windows PowerShell:**
-```powershell
-$env:STEP_MODE="1"; pytest tests/test_flights.py -v -s
-```
-
 ### Run headless (no browser window)
 
 Edit `utils/driver.py` and change `create_driver(headless=True)` in the driver fixture, or add a `--headless` option if needed.
